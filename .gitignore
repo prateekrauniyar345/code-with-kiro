@@ -1,0 +1,17 @@
+._*
+!.gitignore
+.DS_Store
+.DS_Store?
+*.swp
+
+
+
+
+# build files
+clean.sh
+
+
+
+
+# notes files
+NOTES.md
